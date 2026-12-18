@@ -1,0 +1,81 @@
+vram_id,vram_gib,gpu_names,gpu_gib_values,model_id,model_checkpoint,atoms_per_struct,structures,raw_winner,raw_end_to_end_speedup,recommended_precision,recommended_slots,target_union_rows,off_total_s,fp16_total_s,fp16_gain_percent,run_speedup_median,run_speedup_max,run_speedup_compute_max
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large,mace-large.model,7,128,off,0.6883,off,37,259.0,31.281,45.448,-45.29,1.275,1.385,1.483
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large,mace-large.model,7,512,off,0.799,off,73,511.0,40.053,50.131,-25.16,1.353,1.466,1.504
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large,mace-large.model,64,128,off,0.996,off,8,512.0,60.694,60.94,-0.41,1.729,1.85,1.851
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large,mace-large.model,64,512,fp16,1.3153,fp16,32,2048.0,139.748,106.244,23.97,1.723,1.821,1.86
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large,mace-large.model,128,128,fp16,1.2217,fp16,16,2048.0,103.199,84.473,18.15,1.755,1.842,1.848
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large-0b2,mace-large-0b2.model,7,128,off,0.6905,off,37,259.0,39.432,57.11,-44.83,1.081,1.253,1.37
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large-0b2,mace-large-0b2.model,7,512,off,0.6886,off,73,511.0,50.058,72.696,-45.22,1.257,1.355,1.372
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large-0b2,mace-large-0b2.model,64,128,off,0.9139,off,8,512.0,71.023,77.713,-9.42,1.409,1.429,1.564
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large-0b2,mace-large-0b2.model,64,512,fp16,1.109,fp16,32,2048.0,154.852,139.626,9.83,1.409,1.427,1.542
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-large-0b2,mace-large-0b2.model,128,128,fp16,1.026,off,8,1024.0,109.995,107.208,2.53,1.432,1.468,1.602
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,7,128,off,0.7066,off,37,259.0,29.324,41.502,-41.53,1.005,1.252,1.151
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,7,512,off,0.7624,off,73,511.0,41.032,53.818,-31.16,1.291,1.496,1.52
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,64,128,off,0.956,off,8,512.0,63.003,65.904,-4.6,1.399,1.492,1.547
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,64,512,fp16,1.1415,fp16,32,2048.0,138.456,121.293,12.4,1.387,1.404,1.52
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,128,128,fp16,1.0924,fp16,16,2048.0,111.631,102.188,8.46,1.417,1.446,1.568
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-small,mace-small.model,7,128,off,0.7553,off,37,259.0,23.194,30.707,-32.39,1.107,1.219,1.224
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-small,mace-small.model,7,512,off,0.8369,off,73,511.0,31.053,37.104,-19.49,1.194,1.287,1.302
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-small,mace-small.model,64,128,off,0.9641,off,8,512.0,40.016,41.504,-3.72,1.571,1.582,1.616
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-small,mace-small.model,64,512,fp16,1.2631,fp16,32,2048.0,96.743,76.589,20.83,1.576,1.585,1.638
+vram_11gb,11,NVIDIA GeForce RTX 2080 Ti,10.57,mace-small,mace-small.model,128,128,fp16,1.1771,fp16,16,2048.0,67.16,57.057,15.04,1.533,1.619,1.642
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large,mace-large.model,7,128,off,0.6532,off,73,511.0,33.727,51.635,-53.1,1.063,1.406,1.349
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large,mace-large.model,7,512,off,0.6829,off,73,511.0,43.34,63.465,-46.44,1.19,1.201,1.258
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large,mace-large.model,64,128,off,0.7291,off,8,512.0,41.816,57.351,-37.15,1.778,1.879,1.921
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large,mace-large.model,64,512,fp16,1.0007,off,16,1024.0,75.901,75.849,0.07,1.797,1.847,1.912
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large,mace-large.model,128,128,off,0.9041,off,16,2048.0,61.373,67.881,-10.6,1.855,1.899,1.957
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large-0b2,mace-large-0b2.model,7,128,off,0.6103,off,128,896.0,40.582,66.494,-63.85,0.978,1.223,1.309
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large-0b2,mace-large-0b2.model,7,512,off,0.671,off,73,511.0,52.219,77.822,-49.03,1.267,1.382,1.439
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large-0b2,mace-large-0b2.model,64,128,off,0.6815,off,8,512.0,52.012,76.323,-46.74,1.514,1.649,1.78
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large-0b2,mace-large-0b2.model,64,512,off,0.8872,off,16,1024.0,86.813,97.846,-12.71,1.582,1.585,1.791
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-large-0b2,mace-large-0b2.model,128,128,off,0.823,off,8,1024.0,69.234,84.125,-21.51,1.548,1.764,1.945
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,7,128,off,0.6348,off,73,511.0,33.061,52.079,-57.52,0.92,1.094,1.204
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,7,512,off,0.6935,off,143,1001.0,43.051,62.077,-44.19,1.034,1.28,1.321
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,64,128,off,0.7263,off,8,512.0,44.847,61.744,-37.68,1.517,1.588,1.689
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,64,512,off,0.9054,off,16,1024.0,77.312,85.386,-10.44,1.461,1.477,1.641
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,128,128,off,0.8157,off,8,1024.0,62.858,77.061,-22.6,1.547,1.557,1.745
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-small,mace-small.model,7,128,off,0.6979,off,37,259.0,23.881,34.219,-43.29,1.089,1.109,1.097
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-small,mace-small.model,7,512,off,0.7923,off,143,1001.0,31.257,39.45,-26.21,1.082,1.272,1.233
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-small,mace-small.model,64,128,off,0.7717,off,32,2048.0,28.665,37.144,-29.58,1.524,1.549,1.55
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-small,mace-small.model,64,512,off,0.9526,off,16,1024.0,49.167,51.613,-4.97,1.459,1.542,1.579
+vram_24gb,24,NVIDIA GeForce RTX 4090,23.52,mace-small,mace-small.model,128,128,off,0.9191,off,16,2048.0,38.52,41.912,-8.81,1.463,1.615,1.658
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large,mace-large.model,7,128,off,0.6247,off,73,511.0,28.053,44.906,-60.08,1.009,1.316,1.394
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large,mace-large.model,7,512,off,0.6553,off,73,511.0,34.988,53.393,-52.6,1.239,1.397,1.464
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large,mace-large.model,64,128,off,0.7303,off,8,512.0,36.9,50.529,-36.93,1.806,1.83,1.854
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large,mace-large.model,64,512,fp16,1.0191,off,16,1024.0,70.931,69.603,1.87,1.733,1.827,1.867
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large,mace-large.model,128,128,off,0.9071,off,16,2048.0,55.573,61.262,-10.24,1.813,1.903,1.917
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large-0b2,mace-large-0b2.model,7,128,off,0.6072,off,128,896.0,35.483,58.441,-64.7,0.927,1.093,1.274
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large-0b2,mace-large-0b2.model,7,512,off,0.7078,off,286,2002.0,48.258,68.181,-41.28,1.234,1.43,1.432
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large-0b2,mace-large-0b2.model,64,128,off,0.707,off,8,512.0,48.553,68.67,-41.43,1.512,1.639,1.724
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large-0b2,mace-large-0b2.model,64,512,off,0.8865,off,16,1024.0,80.852,91.2,-12.8,1.586,1.589,1.732
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-large-0b2,mace-large-0b2.model,128,128,off,0.8285,off,8,1024.0,64.592,77.966,-20.71,1.472,1.726,1.869
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,7,128,off,0.6153,off,37,259.0,27.013,43.902,-62.52,0.926,0.989,1.168
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,7,512,off,0.6537,off,73,511.0,34.282,52.445,-52.98,1.191,1.34,1.37
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,64,128,off,0.6831,off,8,512.0,37.198,54.453,-46.39,1.534,1.552,1.645
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,64,512,off,0.9522,off,16,1024.0,69.687,73.184,-5.02,1.496,1.499,1.655
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,128,128,off,0.879,off,8,1024.0,56.884,64.713,-13.76,1.531,1.612,1.729
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-small,mace-small.model,7,128,off,0.6561,off,37,259.0,19.244,29.332,-52.42,0.949,1.105,1.111
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-small,mace-small.model,7,512,off,0.7207,off,143,1001.0,25.806,35.809,-38.76,1.048,1.169,1.174
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-small,mace-small.model,64,128,off,0.8139,off,32,2048.0,26.407,32.447,-22.87,1.417,1.545,1.553
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-small,mace-small.model,64,512,off,0.9179,off,16,1024.0,43.888,47.813,-8.94,1.378,1.543,1.582
+vram_48gb,48,NVIDIA GeForce RTX 4090 D,47.37,mace-small,mace-small.model,128,128,off,0.8353,off,8,1024.0,34.495,41.297,-19.72,1.448,1.568,1.634
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large,mace-large.model,7,128,off,0.6367,off,128,896.0,38.24,60.063,-57.07,1.039,1.183,1.15
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large,mace-large.model,7,512,off,0.6961,off,143,1001.0,45.886,65.915,-43.65,1.211,1.24,1.261
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large,mace-large.model,64,128,off,0.7016,off,8,512.0,44.261,63.086,-42.53,1.731,1.876,1.879
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large,mace-large.model,64,512,off,0.8672,off,16,1024.0,65.426,75.444,-15.31,1.678,1.815,1.892
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large,mace-large.model,128,128,off,0.7762,off,8,1024.0,52.71,67.909,-28.84,1.869,1.898,1.971
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large-0b2,mace-large-0b2.model,7,128,off,0.6409,off,128,896.0,48.844,76.212,-56.03,0.877,0.971,0.998
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large-0b2,mace-large-0b2.model,7,512,off,0.6778,off,286,2002.0,56.998,84.088,-47.53,1.125,1.173,1.19
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large-0b2,mace-large-0b2.model,64,128,off,0.6485,off,32,2048.0,51.04,78.707,-54.21,1.515,1.589,1.661
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large-0b2,mace-large-0b2.model,64,512,off,0.802,off,16,1024.0,75.71,94.407,-24.7,1.448,1.539,1.642
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-large-0b2,mace-large-0b2.model,128,128,off,0.7598,off,8,1024.0,64.198,84.488,-31.61,1.458,1.647,1.852
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,7,128,off,0.6309,off,128,896.0,36.541,57.917,-58.5,0.936,0.976,1.158
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,7,512,off,0.6732,off,73,511.0,43.693,64.907,-48.55,1.062,1.328,1.354
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,64,128,off,0.7244,off,32,2048.0,43.711,60.34,-38.04,1.372,1.574,1.575
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,64,512,off,0.8546,off,32,2048.0,63.523,74.332,-17.02,1.287,1.512,1.628
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-mace-matpes-pbe-0,mace-mace-matpes-pbe-0.model,128,128,off,0.7524,off,16,2048.0,54.65,72.632,-32.9,1.4,1.633,1.702
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-small,mace-small.model,7,128,off,0.6743,off,128,896.0,26.396,39.143,-48.29,0.983,1.026,1.026
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-small,mace-small.model,7,512,off,0.7773,off,143,1001.0,33.416,42.992,-28.66,1.031,1.041,1.051
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-small,mace-small.model,64,128,off,0.7324,off,32,2048.0,28.801,39.322,-36.53,1.267,1.513,1.514
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-small,mace-small.model,64,512,off,0.8315,off,32,2048.0,43.0,51.715,-20.27,1.22,1.476,1.545
+vram_96gb,96,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,94.97,mace-small,mace-small.model,128,128,off,0.8312,off,16,2048.0,34.402,41.387,-20.3,1.287,1.341,1.385

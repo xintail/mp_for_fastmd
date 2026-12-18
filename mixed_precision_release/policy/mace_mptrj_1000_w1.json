@@ -1,0 +1,3855 @@
+{
+  "cells": [
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.059,
+        "fp16_end_to_end_gain_fraction": 0.0558,
+        "paired_run_compute_speedup_max": 1.623,
+        "paired_run_wall_speedup_max": 1.64,
+        "paired_run_wall_speedup_median": 1.572,
+        "paired_run_wall_speedup_min": 1.346,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 26.424,
+        "converged": 123,
+        "drain": false,
+        "max_steps_hit": 5,
+        "peak_gib": 0.35,
+        "per_structure_ms": 353.556,
+        "planned_slots": 12,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 768.0,
+        "run_s": 18.831,
+        "slots": 12,
+        "total_s": 45.255
+      },
+      "fp16_best": {
+        "construct_s": 26.424,
+        "converged": 123,
+        "drain": false,
+        "max_steps_hit": 5,
+        "peak_gib": 0.35,
+        "per_structure_ms": 353.556,
+        "planned_slots": 12,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 768.0,
+        "run_s": 18.831,
+        "slots": 12,
+        "total_s": 45.255
+      },
+      "fp16_run_best": {
+        "construct_s": 26.424,
+        "converged": 123,
+        "drain": false,
+        "max_steps_hit": 5,
+        "peak_gib": 0.35,
+        "per_structure_ms": 353.556,
+        "planned_slots": 12,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 768.0,
+        "run_s": 18.831,
+        "slots": 12,
+        "total_s": 45.255
+      },
+      "gpu_gib": 10.57,
+      "gpu_gib_values": [
+        10.57
+      ],
+      "gpu_id": "vram_11gb",
+      "gpu_name": "NVIDIA GeForce RTX 2080 Ti",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 2080 Ti"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 18.354,
+        "converged": 121,
+        "drain": false,
+        "max_steps_hit": 7,
+        "peak_gib": 0.406,
+        "per_structure_ms": 374.433,
+        "planned_slots": 8,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 512.0,
+        "run_s": 29.574,
+        "slots": 8,
+        "total_s": 47.927
+      },
+      "off_run_best": {
+        "construct_s": 18.354,
+        "converged": 121,
+        "drain": false,
+        "max_steps_hit": 7,
+        "peak_gib": 0.406,
+        "per_structure_ms": 374.433,
+        "planned_slots": 8,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 512.0,
+        "run_s": 29.574,
+        "slots": 8,
+        "total_s": 47.927
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.059,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 12,
+        "target_union_rows": 768.0
+      },
+      "source_file": "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s128__fast__r1.json",
+      "source_files": [
+        "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s128__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 128,
+      "structures_requested": 128,
+      "vram_gib": 11,
+      "vram_id": "vram_11gb",
+      "vram_range_gib": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.2082,
+        "fp16_end_to_end_gain_fraction": 0.1723,
+        "paired_run_compute_speedup_max": 1.657,
+        "paired_run_wall_speedup_max": 1.585,
+        "paired_run_wall_speedup_median": 1.585,
+        "paired_run_wall_speedup_min": 1.585,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 27.101,
+        "converged": 245,
+        "drain": false,
+        "max_steps_hit": 11,
+        "peak_gib": 0.747,
+        "per_structure_ms": 256.929,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 38.673,
+        "slots": 32,
+        "total_s": 65.774
+      },
+      "fp16_best": {
+        "construct_s": 27.101,
+        "converged": 245,
+        "drain": false,
+        "max_steps_hit": 11,
+        "peak_gib": 0.747,
+        "per_structure_ms": 256.929,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 38.673,
+        "slots": 32,
+        "total_s": 65.774
+      },
+      "fp16_run_best": {
+        "construct_s": 27.101,
+        "converged": 245,
+        "drain": false,
+        "max_steps_hit": 11,
+        "peak_gib": 0.747,
+        "per_structure_ms": 256.929,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 38.673,
+        "slots": 32,
+        "total_s": 65.774
+      },
+      "gpu_gib": 10.57,
+      "gpu_gib_values": [
+        10.57
+      ],
+      "gpu_id": "vram_11gb",
+      "gpu_name": "NVIDIA GeForce RTX 2080 Ti",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 2080 Ti"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 18.157,
+        "converged": 245,
+        "drain": false,
+        "max_steps_hit": 11,
+        "peak_gib": 1.289,
+        "per_structure_ms": 310.431,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 61.313,
+        "slots": 32,
+        "total_s": 79.47
+      },
+      "off_run_best": {
+        "construct_s": 18.157,
+        "converged": 245,
+        "drain": false,
+        "max_steps_hit": 11,
+        "peak_gib": 1.289,
+        "per_structure_ms": 310.431,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 61.313,
+        "slots": 32,
+        "total_s": 79.47
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.2082,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s256__fast__r1.json",
+      "source_files": [
+        "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s256__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 256,
+      "structures_requested": 256,
+      "vram_gib": 11,
+      "vram_id": "vram_11gb",
+      "vram_range_gib": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.266,
+        "fp16_end_to_end_gain_fraction": 0.2101,
+        "paired_run_compute_speedup_max": 1.638,
+        "paired_run_wall_speedup_max": 1.564,
+        "paired_run_wall_speedup_median": 1.564,
+        "paired_run_wall_speedup_min": 1.564,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 26.645,
+        "converged": 365,
+        "drain": false,
+        "max_steps_hit": 19,
+        "peak_gib": 0.747,
+        "per_structure_ms": 201.917,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 50.891,
+        "slots": 32,
+        "total_s": 77.536
+      },
+      "fp16_best": {
+        "construct_s": 26.645,
+        "converged": 365,
+        "drain": false,
+        "max_steps_hit": 19,
+        "peak_gib": 0.747,
+        "per_structure_ms": 201.917,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 50.891,
+        "slots": 32,
+        "total_s": 77.536
+      },
+      "fp16_run_best": {
+        "construct_s": 26.645,
+        "converged": 365,
+        "drain": false,
+        "max_steps_hit": 19,
+        "peak_gib": 0.747,
+        "per_structure_ms": 201.917,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 50.891,
+        "slots": 32,
+        "total_s": 77.536
+      },
+      "gpu_gib": 10.57,
+      "gpu_gib_values": [
+        10.57
+      ],
+      "gpu_id": "vram_11gb",
+      "gpu_name": "NVIDIA GeForce RTX 2080 Ti",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 2080 Ti"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 18.572,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 1.289,
+        "per_structure_ms": 255.62,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 79.585,
+        "slots": 32,
+        "total_s": 98.158
+      },
+      "off_run_best": {
+        "construct_s": 18.572,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 1.289,
+        "per_structure_ms": 255.62,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 79.585,
+        "slots": 32,
+        "total_s": 98.158
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.266,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s384__fast__r1.json",
+      "source_files": [
+        "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s384__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 384,
+      "structures_requested": 384,
+      "vram_gib": 11,
+      "vram_id": "vram_11gb",
+      "vram_range_gib": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.3035,
+        "fp16_end_to_end_gain_fraction": 0.2328,
+        "paired_run_compute_speedup_max": 1.651,
+        "paired_run_wall_speedup_max": 1.589,
+        "paired_run_wall_speedup_median": 1.582,
+        "paired_run_wall_speedup_min": 1.54,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 25.979,
+        "converged": 491,
+        "drain": false,
+        "max_steps_hit": 21,
+        "peak_gib": 0.431,
+        "per_structure_ms": 183.335,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 67.888,
+        "slots": 16,
+        "total_s": 93.867
+      },
+      "fp16_best": {
+        "construct_s": 25.979,
+        "converged": 491,
+        "drain": false,
+        "max_steps_hit": 21,
+        "peak_gib": 0.431,
+        "per_structure_ms": 183.335,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 67.888,
+        "slots": 16,
+        "total_s": 93.867
+      },
+      "fp16_run_best": {
+        "construct_s": 25.979,
+        "converged": 491,
+        "drain": false,
+        "max_steps_hit": 21,
+        "peak_gib": 0.431,
+        "per_structure_ms": 183.335,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 67.888,
+        "slots": 16,
+        "total_s": 93.867
+      },
+      "gpu_gib": 10.57,
+      "gpu_gib_values": [
+        10.57
+      ],
+      "gpu_id": "vram_11gb",
+      "gpu_name": "NVIDIA GeForce RTX 2080 Ti",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 2080 Ti"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 17.83,
+        "converged": 492,
+        "drain": false,
+        "max_steps_hit": 20,
+        "peak_gib": 0.717,
+        "per_structure_ms": 238.971,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 104.523,
+        "slots": 16,
+        "total_s": 122.353
+      },
+      "off_run_best": {
+        "construct_s": 17.83,
+        "converged": 492,
+        "drain": false,
+        "max_steps_hit": 20,
+        "peak_gib": 0.717,
+        "per_structure_ms": 238.971,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 104.523,
+        "slots": 16,
+        "total_s": 122.353
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.3035,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 16,
+        "target_union_rows": 1024.0
+      },
+      "source_file": "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s512__fast__r1.json",
+      "source_files": [
+        "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s512__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 512,
+      "structures_requested": 512,
+      "vram_gib": 11,
+      "vram_id": "vram_11gb",
+      "vram_range_gib": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.3725,
+        "fp16_end_to_end_gain_fraction": 0.2714,
+        "paired_run_compute_speedup_max": 1.635,
+        "paired_run_wall_speedup_max": 1.568,
+        "paired_run_wall_speedup_median": 1.568,
+        "paired_run_wall_speedup_min": 1.568,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 26.772,
+        "converged": 736,
+        "drain": false,
+        "max_steps_hit": 32,
+        "peak_gib": 0.747,
+        "per_structure_ms": 156.855,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 93.693,
+        "slots": 32,
+        "total_s": 120.464
+      },
+      "fp16_best": {
+        "construct_s": 26.772,
+        "converged": 736,
+        "drain": false,
+        "max_steps_hit": 32,
+        "peak_gib": 0.747,
+        "per_structure_ms": 156.855,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 93.693,
+        "slots": 32,
+        "total_s": 120.464
+      },
+      "fp16_run_best": {
+        "construct_s": 26.772,
+        "converged": 736,
+        "drain": false,
+        "max_steps_hit": 32,
+        "peak_gib": 0.747,
+        "per_structure_ms": 156.855,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 93.693,
+        "slots": 32,
+        "total_s": 120.464
+      },
+      "gpu_gib": 10.57,
+      "gpu_gib_values": [
+        10.57
+      ],
+      "gpu_id": "vram_11gb",
+      "gpu_name": "NVIDIA GeForce RTX 2080 Ti",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 2080 Ti"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 18.429,
+        "converged": 739,
+        "drain": false,
+        "max_steps_hit": 29,
+        "peak_gib": 1.289,
+        "per_structure_ms": 215.289,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 146.913,
+        "slots": 32,
+        "total_s": 165.342
+      },
+      "off_run_best": {
+        "construct_s": 18.429,
+        "converged": 739,
+        "drain": false,
+        "max_steps_hit": 29,
+        "peak_gib": 1.289,
+        "per_structure_ms": 215.289,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 146.913,
+        "slots": 32,
+        "total_s": 165.342
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.3725,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s768__fast__r1.json",
+      "source_files": [
+        "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s768__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 768,
+      "structures_requested": 768,
+      "vram_gib": 11,
+      "vram_id": "vram_11gb",
+      "vram_range_gib": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.3373,
+        "fp16_end_to_end_gain_fraction": 0.2522,
+        "paired_run_compute_speedup_max": 1.634,
+        "paired_run_wall_speedup_max": 1.59,
+        "paired_run_wall_speedup_median": 1.525,
+        "paired_run_wall_speedup_min": 1.482,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 26.781,
+        "converged": 989,
+        "drain": false,
+        "max_steps_hit": 35,
+        "peak_gib": 0.747,
+        "per_structure_ms": 137.014,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 113.521,
+        "slots": 32,
+        "total_s": 140.302
+      },
+      "fp16_best": {
+        "construct_s": 26.781,
+        "converged": 989,
+        "drain": false,
+        "max_steps_hit": 35,
+        "peak_gib": 0.747,
+        "per_structure_ms": 137.014,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 113.521,
+        "slots": 32,
+        "total_s": 140.302
+      },
+      "fp16_run_best": {
+        "construct_s": 26.781,
+        "converged": 989,
+        "drain": false,
+        "max_steps_hit": 35,
+        "peak_gib": 0.747,
+        "per_structure_ms": 137.014,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 113.521,
+        "slots": 32,
+        "total_s": 140.302
+      },
+      "gpu_gib": 10.57,
+      "gpu_gib_values": [
+        10.57
+      ],
+      "gpu_id": "vram_11gb",
+      "gpu_name": "NVIDIA GeForce RTX 2080 Ti",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 2080 Ti"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 19.411,
+        "converged": 990,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 1.289,
+        "per_structure_ms": 183.223,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 168.21,
+        "slots": 32,
+        "total_s": 187.621
+      },
+      "off_run_best": {
+        "construct_s": 19.411,
+        "converged": 990,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 1.289,
+        "per_structure_ms": 183.223,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 168.21,
+        "slots": 32,
+        "total_s": 187.621
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.3373,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s1024__fast__r1.json",
+      "source_files": [
+        "2080-11/runs/grid/autodl-container-22da11ad52-0d0178e1_retry/autodl-container-22da11ad52-0d0178e1__mace__mace-small__a64_s1024__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 1024,
+      "structures_requested": 1024,
+      "vram_gib": 11,
+      "vram_id": "vram_11gb",
+      "vram_range_gib": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.8243,
+        "fp16_end_to_end_gain_fraction": -0.2131,
+        "paired_run_compute_speedup_max": 1.691,
+        "paired_run_wall_speedup_max": 1.675,
+        "paired_run_wall_speedup_median": 1.478,
+        "paired_run_wall_speedup_min": 1.105,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 27.753,
+        "converged": 122,
+        "drain": false,
+        "max_steps_hit": 6,
+        "peak_gib": 0.431,
+        "per_structure_ms": 291.639,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 9.578,
+        "slots": 16,
+        "total_s": 37.33
+      },
+      "fp16_best": {
+        "construct_s": 27.753,
+        "converged": 122,
+        "drain": false,
+        "max_steps_hit": 6,
+        "peak_gib": 0.431,
+        "per_structure_ms": 291.639,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 9.578,
+        "slots": 16,
+        "total_s": 37.33
+      },
+      "fp16_run_best": {
+        "construct_s": 27.753,
+        "converged": 122,
+        "drain": false,
+        "max_steps_hit": 6,
+        "peak_gib": 0.431,
+        "per_structure_ms": 291.639,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 9.578,
+        "slots": 16,
+        "total_s": 37.33
+      },
+      "gpu_gib": 27.49,
+      "gpu_gib_values": [
+        23.52,
+        31.47
+      ],
+      "gpu_id": "vram_24gb",
+      "gpu_name": "NVIDIA GeForce RTX 4080 SUPER, NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4080 SUPER",
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 17.875,
+        "converged": 122,
+        "drain": false,
+        "max_steps_hit": 6,
+        "peak_gib": 0.717,
+        "per_structure_ms": 240.41,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 12.898,
+        "slots": 16,
+        "total_s": 30.773
+      },
+      "off_run_best": {
+        "construct_s": 18.267,
+        "converged": 121,
+        "drain": false,
+        "max_steps_hit": 7,
+        "peak_gib": 0.568,
+        "per_structure_ms": 241.441,
+        "planned_slots": 12,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 768.0,
+        "run_s": 12.638,
+        "slots": 12,
+        "total_s": 30.904
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 16,
+        "target_union_rows": 1024.0
+      },
+      "source_file": "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s128__fast__r1.json",
+      "source_files": [
+        "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s128__fast__r1.json",
+        "4090-24/runs/grid/autodl-container-e37546bb9b-4a268771_retry/autodl-container-e37546bb9b-4a268771__mace__mace-small__a64_s128__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 128,
+      "structures_requested": 128,
+      "vram_gib": 24,
+      "vram_id": "vram_24gb",
+      "vram_range_gib": [
+        20.0,
+        40.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.9757,
+        "fp16_end_to_end_gain_fraction": -0.0249,
+        "paired_run_compute_speedup_max": 1.613,
+        "paired_run_wall_speedup_max": 1.518,
+        "paired_run_wall_speedup_median": 1.518,
+        "paired_run_wall_speedup_min": 1.518,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 28.204,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 0.747,
+        "per_structure_ms": 178.586,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 17.514,
+        "slots": 32,
+        "total_s": 45.718
+      },
+      "fp16_best": {
+        "construct_s": 28.204,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 0.747,
+        "per_structure_ms": 178.586,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 17.514,
+        "slots": 32,
+        "total_s": 45.718
+      },
+      "fp16_run_best": {
+        "construct_s": 28.204,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 0.747,
+        "per_structure_ms": 178.586,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 17.514,
+        "slots": 32,
+        "total_s": 45.718
+      },
+      "gpu_gib": 27.49,
+      "gpu_gib_values": [
+        23.52,
+        31.47
+      ],
+      "gpu_id": "vram_24gb",
+      "gpu_name": "NVIDIA GeForce RTX 4080 SUPER, NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4080 SUPER",
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 18.018,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 1.289,
+        "per_structure_ms": 174.254,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 26.591,
+        "slots": 32,
+        "total_s": 44.609
+      },
+      "off_run_best": {
+        "construct_s": 18.018,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 1.289,
+        "per_structure_ms": 174.254,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 26.591,
+        "slots": 32,
+        "total_s": 44.609
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s256__fast__r1.json",
+      "source_files": [
+        "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s256__fast__r1.json",
+        "4090-24/runs/grid/autodl-container-e37546bb9b-4a268771_retry/autodl-container-e37546bb9b-4a268771__mace__mace-small__a64_s256__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 256,
+      "structures_requested": 256,
+      "vram_gib": 24,
+      "vram_id": "vram_24gb",
+      "vram_range_gib": [
+        20.0,
+        40.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.03,
+        "fp16_end_to_end_gain_fraction": 0.0292,
+        "paired_run_compute_speedup_max": 1.622,
+        "paired_run_wall_speedup_max": 1.512,
+        "paired_run_wall_speedup_median": 1.512,
+        "paired_run_wall_speedup_min": 1.512,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 28.474,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 0.747,
+        "per_structure_ms": 135.142,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 23.42,
+        "slots": 32,
+        "total_s": 51.895
+      },
+      "fp16_best": {
+        "construct_s": 28.474,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 0.747,
+        "per_structure_ms": 135.142,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 23.42,
+        "slots": 32,
+        "total_s": 51.895
+      },
+      "fp16_run_best": {
+        "construct_s": 28.474,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 0.747,
+        "per_structure_ms": 135.142,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 23.42,
+        "slots": 32,
+        "total_s": 51.895
+      },
+      "gpu_gib": 27.49,
+      "gpu_gib_values": [
+        23.52,
+        31.47
+      ],
+      "gpu_id": "vram_24gb",
+      "gpu_name": "NVIDIA GeForce RTX 4080 SUPER, NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4080 SUPER",
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 18.044,
+        "converged": 368,
+        "drain": false,
+        "max_steps_hit": 16,
+        "peak_gib": 1.289,
+        "per_structure_ms": 139.202,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 35.41,
+        "slots": 32,
+        "total_s": 53.453
+      },
+      "off_run_best": {
+        "construct_s": 18.044,
+        "converged": 368,
+        "drain": false,
+        "max_steps_hit": 16,
+        "peak_gib": 1.289,
+        "per_structure_ms": 139.202,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 35.41,
+        "slots": 32,
+        "total_s": 53.453
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s384__fast__r1.json",
+      "source_files": [
+        "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s384__fast__r1.json",
+        "4090-24/runs/grid/autodl-container-e37546bb9b-4a268771_retry/autodl-container-e37546bb9b-4a268771__mace__mace-small__a64_s384__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 384,
+      "structures_requested": 384,
+      "vram_gib": 24,
+      "vram_id": "vram_24gb",
+      "vram_range_gib": [
+        20.0,
+        40.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.0014,
+        "fp16_end_to_end_gain_fraction": 0.0014,
+        "paired_run_compute_speedup_max": 1.704,
+        "paired_run_wall_speedup_max": 1.626,
+        "paired_run_wall_speedup_median": 1.57,
+        "paired_run_wall_speedup_min": 1.297,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 28.862,
+        "converged": 492,
+        "drain": false,
+        "max_steps_hit": 20,
+        "peak_gib": 0.747,
+        "per_structure_ms": 117.91,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 31.508,
+        "slots": 32,
+        "total_s": 60.37
+      },
+      "fp16_best": {
+        "construct_s": 28.862,
+        "converged": 492,
+        "drain": false,
+        "max_steps_hit": 20,
+        "peak_gib": 0.747,
+        "per_structure_ms": 117.91,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 31.508,
+        "slots": 32,
+        "total_s": 60.37
+      },
+      "fp16_run_best": {
+        "construct_s": 28.862,
+        "converged": 492,
+        "drain": false,
+        "max_steps_hit": 20,
+        "peak_gib": 0.747,
+        "per_structure_ms": 117.91,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 31.508,
+        "slots": 32,
+        "total_s": 60.37
+      },
+      "gpu_gib": 27.49,
+      "gpu_gib_values": [
+        23.52,
+        31.47
+      ],
+      "gpu_id": "vram_24gb",
+      "gpu_name": "NVIDIA GeForce RTX 4080 SUPER, NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4080 SUPER",
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 17.968,
+        "converged": 493,
+        "drain": false,
+        "max_steps_hit": 19,
+        "peak_gib": 0.717,
+        "per_structure_ms": 118.074,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 42.486,
+        "slots": 16,
+        "total_s": 60.454
+      },
+      "off_run_best": {
+        "construct_s": 17.968,
+        "converged": 493,
+        "drain": false,
+        "max_steps_hit": 19,
+        "peak_gib": 0.717,
+        "per_structure_ms": 118.074,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 42.486,
+        "slots": 16,
+        "total_s": 60.454
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 16,
+        "target_union_rows": 1024.0
+      },
+      "source_file": "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s512__fast__r1.json",
+      "source_files": [
+        "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s512__fast__r1.json",
+        "4090-24/runs/grid/autodl-container-e37546bb9b-4a268771_retry/autodl-container-e37546bb9b-4a268771__mace__mace-small__a64_s512__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 512,
+      "structures_requested": 512,
+      "vram_gib": 24,
+      "vram_id": "vram_24gb",
+      "vram_range_gib": [
+        20.0,
+        40.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.1547,
+        "fp16_end_to_end_gain_fraction": 0.134,
+        "paired_run_compute_speedup_max": 1.615,
+        "paired_run_wall_speedup_max": 1.486,
+        "paired_run_wall_speedup_median": 1.486,
+        "paired_run_wall_speedup_min": 1.486,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 28.517,
+        "converged": 734,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 0.747,
+        "per_structure_ms": 93.994,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 43.67,
+        "slots": 32,
+        "total_s": 72.187
+      },
+      "fp16_best": {
+        "construct_s": 28.517,
+        "converged": 734,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 0.747,
+        "per_structure_ms": 93.994,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 43.67,
+        "slots": 32,
+        "total_s": 72.187
+      },
+      "fp16_run_best": {
+        "construct_s": 28.517,
+        "converged": 734,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 0.747,
+        "per_structure_ms": 93.994,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 43.67,
+        "slots": 32,
+        "total_s": 72.187
+      },
+      "gpu_gib": 27.49,
+      "gpu_gib_values": [
+        23.52,
+        31.47
+      ],
+      "gpu_id": "vram_24gb",
+      "gpu_name": "NVIDIA GeForce RTX 4080 SUPER, NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4080 SUPER",
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 18.471,
+        "converged": 740,
+        "drain": false,
+        "max_steps_hit": 28,
+        "peak_gib": 1.289,
+        "per_structure_ms": 108.532,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 64.881,
+        "slots": 32,
+        "total_s": 83.353
+      },
+      "off_run_best": {
+        "construct_s": 18.471,
+        "converged": 740,
+        "drain": false,
+        "max_steps_hit": 28,
+        "peak_gib": 1.289,
+        "per_structure_ms": 108.532,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 64.881,
+        "slots": 32,
+        "total_s": 83.353
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.1547,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s768__fast__r1.json",
+      "source_files": [
+        "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s768__fast__r1.json",
+        "4090-24/runs/grid/autodl-container-e37546bb9b-4a268771_retry/autodl-container-e37546bb9b-4a268771__mace__mace-small__a64_s768__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 768,
+      "structures_requested": 768,
+      "vram_gib": 24,
+      "vram_id": "vram_24gb",
+      "vram_range_gib": [
+        20.0,
+        40.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.1512,
+        "fp16_end_to_end_gain_fraction": 0.1313,
+        "paired_run_compute_speedup_max": 1.697,
+        "paired_run_wall_speedup_max": 1.603,
+        "paired_run_wall_speedup_median": 1.564,
+        "paired_run_wall_speedup_min": 1.286,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 27.824,
+        "converged": 986,
+        "drain": false,
+        "max_steps_hit": 38,
+        "peak_gib": 0.747,
+        "per_structure_ms": 79.878,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 53.971,
+        "slots": 32,
+        "total_s": 81.795
+      },
+      "fp16_best": {
+        "construct_s": 27.824,
+        "converged": 986,
+        "drain": false,
+        "max_steps_hit": 38,
+        "peak_gib": 0.747,
+        "per_structure_ms": 79.878,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 53.971,
+        "slots": 32,
+        "total_s": 81.795
+      },
+      "fp16_run_best": {
+        "construct_s": 27.824,
+        "converged": 986,
+        "drain": false,
+        "max_steps_hit": 38,
+        "peak_gib": 0.747,
+        "per_structure_ms": 79.878,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 53.971,
+        "slots": 32,
+        "total_s": 81.795
+      },
+      "gpu_gib": 27.49,
+      "gpu_gib_values": [
+        23.52,
+        31.47
+      ],
+      "gpu_id": "vram_24gb",
+      "gpu_name": "NVIDIA GeForce RTX 4080 SUPER, NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4080 SUPER",
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 17.795,
+        "converged": 990,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 0.717,
+        "per_structure_ms": 91.954,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 76.366,
+        "slots": 16,
+        "total_s": 94.161
+      },
+      "off_run_best": {
+        "construct_s": 17.795,
+        "converged": 990,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 0.717,
+        "per_structure_ms": 91.954,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 76.366,
+        "slots": 16,
+        "total_s": 94.161
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.1512,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s1024__fast__r1.json",
+      "source_files": [
+        "4080-32/runs/grid/autodl-container-qftv8sufqw-badfa26c_retry/autodl-container-qftv8sufqw-badfa26c__mace__mace-small__a64_s1024__fast__r1.json",
+        "4090-24/runs/grid/autodl-container-e37546bb9b-4a268771_retry/autodl-container-e37546bb9b-4a268771__mace__mace-small__a64_s1024__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 1024,
+      "structures_requested": 1024,
+      "vram_gib": 24,
+      "vram_id": "vram_24gb",
+      "vram_range_gib": [
+        20.0,
+        40.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.8803,
+        "fp16_end_to_end_gain_fraction": -0.136,
+        "paired_run_compute_speedup_max": 1.605,
+        "paired_run_wall_speedup_max": 1.6,
+        "paired_run_wall_speedup_median": 1.455,
+        "paired_run_wall_speedup_min": 1.07,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 17.971,
+        "converged": 122,
+        "drain": false,
+        "max_steps_hit": 6,
+        "peak_gib": 0.431,
+        "per_structure_ms": 202.586,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 7.96,
+        "slots": 16,
+        "total_s": 25.931
+      },
+      "fp16_best": {
+        "construct_s": 17.971,
+        "converged": 122,
+        "drain": false,
+        "max_steps_hit": 6,
+        "peak_gib": 0.431,
+        "per_structure_ms": 202.586,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 7.96,
+        "slots": 16,
+        "total_s": 25.931
+      },
+      "fp16_run_best": {
+        "construct_s": 17.971,
+        "converged": 122,
+        "drain": false,
+        "max_steps_hit": 6,
+        "peak_gib": 0.431,
+        "per_structure_ms": 202.586,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 7.96,
+        "slots": 16,
+        "total_s": 25.931
+      },
+      "gpu_gib": 47.37,
+      "gpu_gib_values": [
+        47.37
+      ],
+      "gpu_id": "vram_48gb",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 11.835,
+        "converged": 121,
+        "drain": false,
+        "max_steps_hit": 7,
+        "peak_gib": 0.568,
+        "per_structure_ms": 178.326,
+        "planned_slots": 12,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 768.0,
+        "run_s": 10.991,
+        "slots": 12,
+        "total_s": 22.826
+      },
+      "off_run_best": {
+        "construct_s": 11.835,
+        "converged": 121,
+        "drain": false,
+        "max_steps_hit": 7,
+        "peak_gib": 0.568,
+        "per_structure_ms": 178.326,
+        "planned_slots": 12,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 768.0,
+        "run_s": 10.991,
+        "slots": 12,
+        "total_s": 22.826
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 12,
+        "target_union_rows": 768.0
+      },
+      "source_file": "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s128__fast__r1.json",
+      "source_files": [
+        "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s128__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 128,
+      "structures_requested": 128,
+      "vram_gib": 48,
+      "vram_id": "vram_48gb",
+      "vram_range_gib": [
+        40.0,
+        56.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.0067,
+        "fp16_end_to_end_gain_fraction": 0.0066,
+        "paired_run_compute_speedup_max": 1.54,
+        "paired_run_wall_speedup_max": 1.47,
+        "paired_run_wall_speedup_median": 1.47,
+        "paired_run_wall_speedup_min": 1.47,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 19.015,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 0.747,
+        "per_structure_ms": 133.73,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 15.22,
+        "slots": 32,
+        "total_s": 34.235
+      },
+      "fp16_best": {
+        "construct_s": 19.015,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 0.747,
+        "per_structure_ms": 133.73,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 15.22,
+        "slots": 32,
+        "total_s": 34.235
+      },
+      "fp16_run_best": {
+        "construct_s": 19.015,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 0.747,
+        "per_structure_ms": 133.73,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 15.22,
+        "slots": 32,
+        "total_s": 34.235
+      },
+      "gpu_gib": 47.37,
+      "gpu_gib_values": [
+        47.37
+      ],
+      "gpu_id": "vram_48gb",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 12.093,
+        "converged": 247,
+        "drain": false,
+        "max_steps_hit": 9,
+        "peak_gib": 1.289,
+        "per_structure_ms": 134.621,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 22.37,
+        "slots": 32,
+        "total_s": 34.463
+      },
+      "off_run_best": {
+        "construct_s": 12.093,
+        "converged": 247,
+        "drain": false,
+        "max_steps_hit": 9,
+        "peak_gib": 1.289,
+        "per_structure_ms": 134.621,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 22.37,
+        "slots": 32,
+        "total_s": 34.463
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s256__fast__r1.json",
+      "source_files": [
+        "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s256__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 256,
+      "structures_requested": 256,
+      "vram_gib": 48,
+      "vram_id": "vram_48gb",
+      "vram_range_gib": [
+        40.0,
+        56.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.0665,
+        "fp16_end_to_end_gain_fraction": 0.0623,
+        "paired_run_compute_speedup_max": 1.536,
+        "paired_run_wall_speedup_max": 1.477,
+        "paired_run_wall_speedup_median": 1.477,
+        "paired_run_wall_speedup_min": 1.477,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 18.642,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 0.747,
+        "per_structure_ms": 100.597,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 19.987,
+        "slots": 32,
+        "total_s": 38.629
+      },
+      "fp16_best": {
+        "construct_s": 18.642,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 0.747,
+        "per_structure_ms": 100.597,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 19.987,
+        "slots": 32,
+        "total_s": 38.629
+      },
+      "fp16_run_best": {
+        "construct_s": 18.642,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 0.747,
+        "per_structure_ms": 100.597,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 19.987,
+        "slots": 32,
+        "total_s": 38.629
+      },
+      "gpu_gib": 47.37,
+      "gpu_gib_values": [
+        47.37
+      ],
+      "gpu_id": "vram_48gb",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 11.669,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 1.289,
+        "per_structure_ms": 107.285,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 29.528,
+        "slots": 32,
+        "total_s": 41.197
+      },
+      "off_run_best": {
+        "construct_s": 11.669,
+        "converged": 367,
+        "drain": false,
+        "max_steps_hit": 17,
+        "peak_gib": 1.289,
+        "per_structure_ms": 107.285,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 29.528,
+        "slots": 32,
+        "total_s": 41.197
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0665,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s384__fast__r1.json",
+      "source_files": [
+        "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s384__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 384,
+      "structures_requested": 384,
+      "vram_gib": 48,
+      "vram_id": "vram_48gb",
+      "vram_range_gib": [
+        40.0,
+        56.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.0696,
+        "fp16_end_to_end_gain_fraction": 0.065,
+        "paired_run_compute_speedup_max": 1.624,
+        "paired_run_wall_speedup_max": 1.577,
+        "paired_run_wall_speedup_median": 1.496,
+        "paired_run_wall_speedup_min": 1.266,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 18.117,
+        "converged": 488,
+        "drain": false,
+        "max_steps_hit": 24,
+        "peak_gib": 0.747,
+        "per_structure_ms": 87.956,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 26.917,
+        "slots": 32,
+        "total_s": 45.034
+      },
+      "fp16_best": {
+        "construct_s": 18.117,
+        "converged": 488,
+        "drain": false,
+        "max_steps_hit": 24,
+        "peak_gib": 0.747,
+        "per_structure_ms": 87.956,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 26.917,
+        "slots": 32,
+        "total_s": 45.034
+      },
+      "fp16_run_best": {
+        "construct_s": 18.117,
+        "converged": 488,
+        "drain": false,
+        "max_steps_hit": 24,
+        "peak_gib": 0.747,
+        "per_structure_ms": 87.956,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 26.917,
+        "slots": 32,
+        "total_s": 45.034
+      },
+      "gpu_gib": 47.37,
+      "gpu_gib_values": [
+        47.37
+      ],
+      "gpu_id": "vram_48gb",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 11.578,
+        "converged": 491,
+        "drain": false,
+        "max_steps_hit": 21,
+        "peak_gib": 0.717,
+        "per_structure_ms": 94.076,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 36.589,
+        "slots": 16,
+        "total_s": 48.167
+      },
+      "off_run_best": {
+        "construct_s": 11.578,
+        "converged": 491,
+        "drain": false,
+        "max_steps_hit": 21,
+        "peak_gib": 0.717,
+        "per_structure_ms": 94.076,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 36.589,
+        "slots": 16,
+        "total_s": 48.167
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0696,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s512__fast__r1.json",
+      "source_files": [
+        "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s512__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 512,
+      "structures_requested": 512,
+      "vram_gib": 48,
+      "vram_id": "vram_48gb",
+      "vram_range_gib": [
+        40.0,
+        56.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.1846,
+        "fp16_end_to_end_gain_fraction": 0.1558,
+        "paired_run_compute_speedup_max": 1.543,
+        "paired_run_wall_speedup_max": 1.461,
+        "paired_run_wall_speedup_median": 1.461,
+        "paired_run_wall_speedup_min": 1.461,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 18.64,
+        "converged": 737,
+        "drain": false,
+        "max_steps_hit": 31,
+        "peak_gib": 0.747,
+        "per_structure_ms": 72.242,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 36.843,
+        "slots": 32,
+        "total_s": 55.482
+      },
+      "fp16_best": {
+        "construct_s": 18.64,
+        "converged": 737,
+        "drain": false,
+        "max_steps_hit": 31,
+        "peak_gib": 0.747,
+        "per_structure_ms": 72.242,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 36.843,
+        "slots": 32,
+        "total_s": 55.482
+      },
+      "fp16_run_best": {
+        "construct_s": 18.64,
+        "converged": 737,
+        "drain": false,
+        "max_steps_hit": 31,
+        "peak_gib": 0.747,
+        "per_structure_ms": 72.242,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 36.843,
+        "slots": 32,
+        "total_s": 55.482
+      },
+      "gpu_gib": 47.37,
+      "gpu_gib_values": [
+        47.37
+      ],
+      "gpu_id": "vram_48gb",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 11.907,
+        "converged": 739,
+        "drain": false,
+        "max_steps_hit": 29,
+        "peak_gib": 1.289,
+        "per_structure_ms": 85.579,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 53.818,
+        "slots": 32,
+        "total_s": 65.725
+      },
+      "off_run_best": {
+        "construct_s": 11.907,
+        "converged": 739,
+        "drain": false,
+        "max_steps_hit": 29,
+        "peak_gib": 1.289,
+        "per_structure_ms": 85.579,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 53.818,
+        "slots": 32,
+        "total_s": 65.725
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.1846,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s768__fast__r1.json",
+      "source_files": [
+        "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s768__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 768,
+      "structures_requested": 768,
+      "vram_gib": 48,
+      "vram_id": "vram_48gb",
+      "vram_range_gib": [
+        40.0,
+        56.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 1.1964,
+        "fp16_end_to_end_gain_fraction": 0.1641,
+        "paired_run_compute_speedup_max": 1.639,
+        "paired_run_wall_speedup_max": 1.58,
+        "paired_run_wall_speedup_median": 1.534,
+        "paired_run_wall_speedup_min": 1.267,
+        "raw_end_to_end_winner": "fp16",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 18.68,
+        "converged": 987,
+        "drain": false,
+        "max_steps_hit": 37,
+        "peak_gib": 0.747,
+        "per_structure_ms": 62.727,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 45.553,
+        "slots": 32,
+        "total_s": 64.233
+      },
+      "fp16_best": {
+        "construct_s": 18.68,
+        "converged": 987,
+        "drain": false,
+        "max_steps_hit": 37,
+        "peak_gib": 0.747,
+        "per_structure_ms": 62.727,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 45.553,
+        "slots": 32,
+        "total_s": 64.233
+      },
+      "fp16_run_best": {
+        "construct_s": 18.68,
+        "converged": 987,
+        "drain": false,
+        "max_steps_hit": 37,
+        "peak_gib": 0.747,
+        "per_structure_ms": 62.727,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 45.553,
+        "slots": 32,
+        "total_s": 64.233
+      },
+      "gpu_gib": 47.37,
+      "gpu_gib_values": [
+        47.37
+      ],
+      "gpu_id": "vram_48gb",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 11.432,
+        "converged": 990,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 0.717,
+        "per_structure_ms": 75.045,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 65.414,
+        "slots": 16,
+        "total_s": 76.846
+      },
+      "off_run_best": {
+        "construct_s": 11.432,
+        "converged": 990,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 0.717,
+        "per_structure_ms": 75.045,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 65.414,
+        "slots": 16,
+        "total_s": 76.846
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.1964,
+        "min_gain": 0.05,
+        "precision": "fp16",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 fp16",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s1024__fast__r1.json",
+      "source_files": [
+        "4090D-48/runs/grid/autodl-container-c5304a8008-09d7b66f_retry/autodl-container-c5304a8008-09d7b66f__mace__mace-small__a64_s1024__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 1024,
+      "structures_requested": 1024,
+      "vram_gib": 48,
+      "vram_id": "vram_48gb",
+      "vram_range_gib": [
+        40.0,
+        56.0
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.7411,
+        "fp16_end_to_end_gain_fraction": -0.3493,
+        "paired_run_compute_speedup_max": 1.324,
+        "paired_run_wall_speedup_max": 1.332,
+        "paired_run_wall_speedup_median": 1.226,
+        "paired_run_wall_speedup_min": 1.171,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 34.237,
+        "converged": 123,
+        "drain": false,
+        "max_steps_hit": 5,
+        "peak_gib": 0.568,
+        "per_structure_ms": 319.244,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 6.627,
+        "slots": 16,
+        "total_s": 40.863
+      },
+      "fp16_best": {
+        "construct_s": 34.237,
+        "converged": 123,
+        "drain": false,
+        "max_steps_hit": 5,
+        "peak_gib": 0.568,
+        "per_structure_ms": 319.244,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 6.627,
+        "slots": 16,
+        "total_s": 40.863
+      },
+      "fp16_run_best": {
+        "construct_s": 34.237,
+        "converged": 123,
+        "drain": false,
+        "max_steps_hit": 5,
+        "peak_gib": 0.568,
+        "per_structure_ms": 319.244,
+        "planned_slots": 16,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 1024.0,
+        "run_s": 6.627,
+        "slots": 16,
+        "total_s": 40.863
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 21.961,
+        "converged": 121,
+        "drain": false,
+        "max_steps_hit": 7,
+        "peak_gib": 0.856,
+        "per_structure_ms": 236.594,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 8.323,
+        "slots": 16,
+        "total_s": 30.284
+      },
+      "off_run_best": {
+        "construct_s": 21.961,
+        "converged": 121,
+        "drain": false,
+        "max_steps_hit": 7,
+        "peak_gib": 0.856,
+        "per_structure_ms": 236.594,
+        "planned_slots": 16,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 1024.0,
+        "run_s": 8.323,
+        "slots": 16,
+        "total_s": 30.284
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 16,
+        "target_union_rows": 1024.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s128__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s128__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 128,
+      "structures_requested": 128,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.8046,
+        "fp16_end_to_end_gain_fraction": -0.2428,
+        "paired_run_compute_speedup_max": 1.314,
+        "paired_run_wall_speedup_max": 1.294,
+        "paired_run_wall_speedup_median": 1.294,
+        "paired_run_wall_speedup_min": 1.294,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 37.813,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 0.887,
+        "per_structure_ms": 194.726,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 12.037,
+        "slots": 32,
+        "total_s": 49.85
+      },
+      "fp16_best": {
+        "construct_s": 37.813,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 0.887,
+        "per_structure_ms": 194.726,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 12.037,
+        "slots": 32,
+        "total_s": 49.85
+      },
+      "fp16_run_best": {
+        "construct_s": 37.813,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 0.887,
+        "per_structure_ms": 194.726,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 12.037,
+        "slots": 32,
+        "total_s": 49.85
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 24.534,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 1.429,
+        "per_structure_ms": 156.684,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 15.577,
+        "slots": 32,
+        "total_s": 40.111
+      },
+      "off_run_best": {
+        "construct_s": 24.534,
+        "converged": 246,
+        "drain": false,
+        "max_steps_hit": 10,
+        "peak_gib": 1.429,
+        "per_structure_ms": 156.684,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 15.577,
+        "slots": 32,
+        "total_s": 40.111
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s256__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s256__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 256,
+      "structures_requested": 256,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.838,
+        "fp16_end_to_end_gain_fraction": -0.1933,
+        "paired_run_compute_speedup_max": 1.303,
+        "paired_run_wall_speedup_max": 1.217,
+        "paired_run_wall_speedup_median": 1.217,
+        "paired_run_wall_speedup_min": 1.217,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 37.012,
+        "converged": 368,
+        "drain": false,
+        "max_steps_hit": 16,
+        "peak_gib": 0.887,
+        "per_structure_ms": 140.64,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 16.993,
+        "slots": 32,
+        "total_s": 54.006
+      },
+      "fp16_best": {
+        "construct_s": 37.012,
+        "converged": 368,
+        "drain": false,
+        "max_steps_hit": 16,
+        "peak_gib": 0.887,
+        "per_structure_ms": 140.64,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 16.993,
+        "slots": 32,
+        "total_s": 54.006
+      },
+      "fp16_run_best": {
+        "construct_s": 37.012,
+        "converged": 368,
+        "drain": false,
+        "max_steps_hit": 16,
+        "peak_gib": 0.887,
+        "per_structure_ms": 140.64,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 16.993,
+        "slots": 32,
+        "total_s": 54.006
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 24.57,
+        "converged": 365,
+        "drain": false,
+        "max_steps_hit": 19,
+        "peak_gib": 1.429,
+        "per_structure_ms": 117.859,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 20.688,
+        "slots": 32,
+        "total_s": 45.258
+      },
+      "off_run_best": {
+        "construct_s": 24.57,
+        "converged": 365,
+        "drain": false,
+        "max_steps_hit": 19,
+        "peak_gib": 1.429,
+        "per_structure_ms": 117.859,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 20.688,
+        "slots": 32,
+        "total_s": 45.258
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s384__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s384__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 384,
+      "structures_requested": 384,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.8607,
+        "fp16_end_to_end_gain_fraction": -0.1618,
+        "paired_run_compute_speedup_max": 1.542,
+        "paired_run_wall_speedup_max": 1.464,
+        "paired_run_wall_speedup_median": 1.314,
+        "paired_run_wall_speedup_min": 1.168,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 35.089,
+        "converged": 489,
+        "drain": false,
+        "max_steps_hit": 23,
+        "peak_gib": 0.887,
+        "per_structure_ms": 111.116,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 21.802,
+        "slots": 32,
+        "total_s": 56.891
+      },
+      "fp16_best": {
+        "construct_s": 35.089,
+        "converged": 489,
+        "drain": false,
+        "max_steps_hit": 23,
+        "peak_gib": 0.887,
+        "per_structure_ms": 111.116,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 21.802,
+        "slots": 32,
+        "total_s": 56.891
+      },
+      "fp16_run_best": {
+        "construct_s": 35.089,
+        "converged": 489,
+        "drain": false,
+        "max_steps_hit": 23,
+        "peak_gib": 0.887,
+        "per_structure_ms": 111.116,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 21.802,
+        "slots": 32,
+        "total_s": 56.891
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 22.193,
+        "converged": 490,
+        "drain": false,
+        "max_steps_hit": 22,
+        "peak_gib": 1.429,
+        "per_structure_ms": 95.636,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 26.773,
+        "slots": 32,
+        "total_s": 48.966
+      },
+      "off_run_best": {
+        "construct_s": 22.193,
+        "converged": 490,
+        "drain": false,
+        "max_steps_hit": 22,
+        "peak_gib": 1.429,
+        "per_structure_ms": 95.636,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 26.773,
+        "slots": 32,
+        "total_s": 48.966
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s512__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s512__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 512,
+      "structures_requested": 512,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.8693,
+        "fp16_end_to_end_gain_fraction": -0.1504,
+        "paired_run_compute_speedup_max": 1.308,
+        "paired_run_wall_speedup_max": 1.177,
+        "paired_run_wall_speedup_median": 1.177,
+        "paired_run_wall_speedup_min": 1.177,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 37.126,
+        "converged": 736,
+        "drain": false,
+        "max_steps_hit": 32,
+        "peak_gib": 0.887,
+        "per_structure_ms": 90.327,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 32.245,
+        "slots": 32,
+        "total_s": 69.371
+      },
+      "fp16_best": {
+        "construct_s": 37.126,
+        "converged": 736,
+        "drain": false,
+        "max_steps_hit": 32,
+        "peak_gib": 0.887,
+        "per_structure_ms": 90.327,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 32.245,
+        "slots": 32,
+        "total_s": 69.371
+      },
+      "fp16_run_best": {
+        "construct_s": 37.126,
+        "converged": 736,
+        "drain": false,
+        "max_steps_hit": 32,
+        "peak_gib": 0.887,
+        "per_structure_ms": 90.327,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 32.245,
+        "slots": 32,
+        "total_s": 69.371
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 22.364,
+        "converged": 740,
+        "drain": false,
+        "max_steps_hit": 28,
+        "peak_gib": 1.429,
+        "per_structure_ms": 78.521,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 37.94,
+        "slots": 32,
+        "total_s": 60.304
+      },
+      "off_run_best": {
+        "construct_s": 22.364,
+        "converged": 740,
+        "drain": false,
+        "max_steps_hit": 28,
+        "peak_gib": 1.429,
+        "per_structure_ms": 78.521,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 37.94,
+        "slots": 32,
+        "total_s": 60.304
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s768__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s768__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 768,
+      "structures_requested": 768,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.9819,
+        "fp16_end_to_end_gain_fraction": -0.0185,
+        "paired_run_compute_speedup_max": 1.547,
+        "paired_run_wall_speedup_max": 1.467,
+        "paired_run_wall_speedup_median": 1.395,
+        "paired_run_wall_speedup_min": 1.169,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 35.441,
+        "converged": 983,
+        "drain": false,
+        "max_steps_hit": 41,
+        "peak_gib": 0.887,
+        "per_structure_ms": 72.304,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 38.598,
+        "slots": 32,
+        "total_s": 74.039
+      },
+      "fp16_best": {
+        "construct_s": 35.441,
+        "converged": 983,
+        "drain": false,
+        "max_steps_hit": 41,
+        "peak_gib": 0.887,
+        "per_structure_ms": 72.304,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 38.598,
+        "slots": 32,
+        "total_s": 74.039
+      },
+      "fp16_run_best": {
+        "construct_s": 35.441,
+        "converged": 983,
+        "drain": false,
+        "max_steps_hit": 41,
+        "peak_gib": 0.887,
+        "per_structure_ms": 72.304,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 38.598,
+        "slots": 32,
+        "total_s": 74.039
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 25.102,
+        "converged": 990,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 1.429,
+        "per_structure_ms": 70.993,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 47.595,
+        "slots": 32,
+        "total_s": 72.696
+      },
+      "off_run_best": {
+        "construct_s": 25.102,
+        "converged": 990,
+        "drain": false,
+        "max_steps_hit": 34,
+        "peak_gib": 1.429,
+        "per_structure_ms": 70.993,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 47.595,
+        "slots": 32,
+        "total_s": 72.696
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1024__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_retry/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1024__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 1024,
+      "structures_requested": 1024,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.9202,
+        "fp16_end_to_end_gain_fraction": -0.0867,
+        "paired_run_compute_speedup_max": 1.293,
+        "paired_run_wall_speedup_max": 1.147,
+        "paired_run_wall_speedup_median": 1.147,
+        "paired_run_wall_speedup_min": 1.147,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 38.064,
+        "converged": 1106,
+        "drain": false,
+        "max_steps_hit": 46,
+        "peak_gib": 0.887,
+        "per_structure_ms": 72.197,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 45.107,
+        "slots": 32,
+        "total_s": 83.171
+      },
+      "fp16_best": {
+        "construct_s": 38.064,
+        "converged": 1106,
+        "drain": false,
+        "max_steps_hit": 46,
+        "peak_gib": 0.887,
+        "per_structure_ms": 72.197,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 45.107,
+        "slots": 32,
+        "total_s": 83.171
+      },
+      "fp16_run_best": {
+        "construct_s": 38.064,
+        "converged": 1106,
+        "drain": false,
+        "max_steps_hit": 46,
+        "peak_gib": 0.887,
+        "per_structure_ms": 72.197,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 45.107,
+        "slots": 32,
+        "total_s": 83.171
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 24.778,
+        "converged": 1113,
+        "drain": false,
+        "max_steps_hit": 39,
+        "peak_gib": 1.428,
+        "per_structure_ms": 66.435,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 51.755,
+        "slots": 32,
+        "total_s": 76.533
+      },
+      "off_run_best": {
+        "construct_s": 24.778,
+        "converged": 1113,
+        "drain": false,
+        "max_steps_hit": 39,
+        "peak_gib": 1.428,
+        "per_structure_ms": 66.435,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 51.755,
+        "slots": 32,
+        "total_s": 76.533
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_96_s32_extra_v2/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1152__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_96_s32_extra_v2/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1152__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 1152,
+      "structures_requested": 1152,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.9593,
+        "fp16_end_to_end_gain_fraction": -0.0425,
+        "paired_run_compute_speedup_max": 1.315,
+        "paired_run_wall_speedup_max": 1.193,
+        "paired_run_wall_speedup_median": 1.193,
+        "paired_run_wall_speedup_min": 1.193,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 34.757,
+        "converged": 1229,
+        "drain": false,
+        "max_steps_hit": 51,
+        "peak_gib": 0.887,
+        "per_structure_ms": 63.882,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 47.012,
+        "slots": 32,
+        "total_s": 81.769
+      },
+      "fp16_best": {
+        "construct_s": 34.757,
+        "converged": 1229,
+        "drain": false,
+        "max_steps_hit": 51,
+        "peak_gib": 0.887,
+        "per_structure_ms": 63.882,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 47.012,
+        "slots": 32,
+        "total_s": 81.769
+      },
+      "fp16_run_best": {
+        "construct_s": 34.757,
+        "converged": 1229,
+        "drain": false,
+        "max_steps_hit": 51,
+        "peak_gib": 0.887,
+        "per_structure_ms": 63.882,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 47.012,
+        "slots": 32,
+        "total_s": 81.769
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 22.36,
+        "converged": 1235,
+        "drain": false,
+        "max_steps_hit": 45,
+        "peak_gib": 1.428,
+        "per_structure_ms": 61.28,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 56.079,
+        "slots": 32,
+        "total_s": 78.439
+      },
+      "off_run_best": {
+        "construct_s": 22.36,
+        "converged": 1235,
+        "drain": false,
+        "max_steps_hit": 45,
+        "peak_gib": 1.428,
+        "per_structure_ms": 61.28,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 56.079,
+        "slots": 32,
+        "total_s": 78.439
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_96_s32_extra_v2/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1280__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_96_s32_extra_v2/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1280__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 1280,
+      "structures_requested": 1280,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.9705,
+        "fp16_end_to_end_gain_fraction": -0.0304,
+        "paired_run_compute_speedup_max": 1.322,
+        "paired_run_wall_speedup_max": 1.223,
+        "paired_run_wall_speedup_median": 1.223,
+        "paired_run_wall_speedup_min": 1.223,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 37.192,
+        "converged": 1357,
+        "drain": false,
+        "max_steps_hit": 51,
+        "peak_gib": 0.887,
+        "per_structure_ms": 63.599,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 52.356,
+        "slots": 32,
+        "total_s": 89.547
+      },
+      "fp16_best": {
+        "construct_s": 37.192,
+        "converged": 1357,
+        "drain": false,
+        "max_steps_hit": 51,
+        "peak_gib": 0.887,
+        "per_structure_ms": 63.599,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 52.356,
+        "slots": 32,
+        "total_s": 89.547
+      },
+      "fp16_run_best": {
+        "construct_s": 37.192,
+        "converged": 1357,
+        "drain": false,
+        "max_steps_hit": 51,
+        "peak_gib": 0.887,
+        "per_structure_ms": 63.599,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 52.356,
+        "slots": 32,
+        "total_s": 89.547
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 22.847,
+        "converged": 1362,
+        "drain": false,
+        "max_steps_hit": 46,
+        "peak_gib": 1.428,
+        "per_structure_ms": 61.721,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 64.056,
+        "slots": 32,
+        "total_s": 86.903
+      },
+      "off_run_best": {
+        "construct_s": 22.847,
+        "converged": 1362,
+        "drain": false,
+        "max_steps_hit": 46,
+        "peak_gib": 1.428,
+        "per_structure_ms": 61.721,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 64.056,
+        "slots": 32,
+        "total_s": 86.903
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_96_s32_extra_v2/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1408__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_96_s32_extra_v2/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1408__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 1408,
+      "structures_requested": 1408,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    },
+    {
+      "atoms_per_struct": 64,
+      "comparison": {
+        "end_to_end_speedup_off_over_fp16": 0.997,
+        "fp16_end_to_end_gain_fraction": -0.003,
+        "paired_run_compute_speedup_max": 1.314,
+        "paired_run_wall_speedup_max": 1.195,
+        "paired_run_wall_speedup_median": 1.195,
+        "paired_run_wall_speedup_min": 1.195,
+        "raw_end_to_end_winner": "off",
+        "run_only_winner": "fp16"
+      },
+      "eligible_fp16": {
+        "construct_s": 34.939,
+        "converged": 1483,
+        "drain": false,
+        "max_steps_hit": 53,
+        "peak_gib": 0.887,
+        "per_structure_ms": 59.516,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 56.477,
+        "slots": 32,
+        "total_s": 91.416
+      },
+      "fp16_best": {
+        "construct_s": 34.939,
+        "converged": 1483,
+        "drain": false,
+        "max_steps_hit": 53,
+        "peak_gib": 0.887,
+        "per_structure_ms": 59.516,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 56.477,
+        "slots": 32,
+        "total_s": 91.416
+      },
+      "fp16_run_best": {
+        "construct_s": 34.939,
+        "converged": 1483,
+        "drain": false,
+        "max_steps_hit": 53,
+        "peak_gib": 0.887,
+        "per_structure_ms": 59.516,
+        "planned_slots": 32,
+        "precision": "fp16",
+        "precision_active": true,
+        "rows_per_union": 2048.0,
+        "run_s": 56.477,
+        "slots": 32,
+        "total_s": 91.416
+      },
+      "gpu_gib": 94.97,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_id": "vram_96gb",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "model_checkpoint": "mace-small.model",
+      "model_family": "mace",
+      "model_id": "mace-small",
+      "off_best": {
+        "construct_s": 23.662,
+        "converged": 1490,
+        "drain": false,
+        "max_steps_hit": 46,
+        "peak_gib": 1.428,
+        "per_structure_ms": 59.336,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 67.478,
+        "slots": 32,
+        "total_s": 91.14
+      },
+      "off_run_best": {
+        "construct_s": 23.662,
+        "converged": 1490,
+        "drain": false,
+        "max_steps_hit": 46,
+        "peak_gib": 1.428,
+        "per_structure_ms": 59.336,
+        "planned_slots": 32,
+        "precision": "off",
+        "precision_active": false,
+        "rows_per_union": 2048.0,
+        "run_s": 67.478,
+        "slots": 32,
+        "total_s": 91.14
+      },
+      "recommendation": {
+        "expected_end_to_end_speedup": 1.0,
+        "min_gain": 0.05,
+        "precision": "off",
+        "reason": "收敛率最多下降 1 个百分点，FP16 端到端至少节时 5.0%，选择 off",
+        "slots": 32,
+        "target_union_rows": 2048.0
+      },
+      "source_file": "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_96_s32_extra_v2/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1536__fast__r1.json",
+      "source_files": [
+        "6000-96/runs/grid/autodl-container-8f24yxu30p-709d9342_96_s32_extra_v2/autodl-container-8f24yxu30p-709d9342__mace__mace-small__a64_s1536__fast__r1.json"
+      ],
+      "source_schema": "t_mp_adaptive_scan/v3",
+      "structures": 1536,
+      "structures_requested": 1536,
+      "vram_gib": 96,
+      "vram_id": "vram_96gb",
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    }
+  ],
+  "description": "MACE MPtrj 多体系弛豫的端到端（construct + run）性能查找表；按显存档位组织，GPU 型号只作为来源信息保留；raw_* 记录严格最小时间，recommendation 记录带安全余量的稳定选择。",
+  "gpu_grouping": {
+    "dimension": "vram_tier",
+    "lower_thresholds_gib": [
+      0.0,
+      20.0,
+      40.0,
+      56.0,
+      85.0
+    ],
+    "nominal_tiers_gib": [
+      11,
+      24,
+      48,
+      64,
+      96
+    ],
+    "note": "策略键为显存档位；gpu_names/gpu_gib_values 仅记录来源设备"
+  },
+  "model_profiles": {
+    "mace-small": {
+      "cells": 28,
+      "checkpoint": "mace-small.model",
+      "family": "mace",
+      "raw_fp16_end_to_end_wins": 15,
+      "recommended_fp16_end_to_end": 12,
+      "run_only_speedup_max": 1.675,
+      "run_only_speedup_mean": 1.458,
+      "run_only_speedup_median": 1.499
+    }
+  },
+  "objective": "end_to_end",
+  "schema": "fastmd.mixed_precision.lookup/v2",
+  "scope": {
+    "anchors": {
+      "capacity_warmup": 1,
+      "cell_filter": "frechet",
+      "datasets": [
+        "test-00000-of-00001.parquet",
+        "train-00004-of-00008.parquet",
+        "train-00005-of-00008.parquet"
+      ],
+      "drain_mode": false,
+      "execution": "whole_step",
+      "fmax": 0.05,
+      "max_steps": 1000,
+      "measure_memory": false,
+      "perturb": 0.1,
+      "profile": "topology",
+      "seed": 0,
+      "self_check": false,
+      "self_check_evidence": false,
+      "steps_per_launch": 5,
+      "union_rows": null,
+      "validate_queued": false
+    },
+    "anchors_consistent": true,
+    "benchmark": "MPtrj relaxation",
+    "gpu_grouping": "vram_tier",
+    "model_family": "mace",
+    "search_mode": "FAST",
+    "skipped_slot_notes": "仅比较有效测点。含 eligible_fp16 的记录已按收敛率筛选。",
+    "vram_tiers_gib": [
+      11,
+      24,
+      48,
+      64,
+      96
+    ]
+  },
+  "selection_policy": {
+    "fallback": {
+      "policy": "runtime_planner",
+      "precision": "off",
+      "slots": null,
+      "target_union_rows": null
+    },
+    "min_end_to_end_gain_for_fp16": 0.05,
+    "tie_breaker": "off"
+  },
+  "source": {
+    "cell_count": 28,
+    "cell_digest_sha256": "820affdee67764137f8e43263f010e89f47e22187babf4d12c6cefed588fca09",
+    "result_json_count": 34,
+    "updated_keys": [
+      [
+        "vram_11gb",
+        "mace-small",
+        64,
+        128
+      ],
+      [
+        "vram_11gb",
+        "mace-small",
+        64,
+        256
+      ],
+      [
+        "vram_11gb",
+        "mace-small",
+        64,
+        384
+      ],
+      [
+        "vram_11gb",
+        "mace-small",
+        64,
+        512
+      ],
+      [
+        "vram_11gb",
+        "mace-small",
+        64,
+        768
+      ],
+      [
+        "vram_11gb",
+        "mace-small",
+        64,
+        1024
+      ],
+      [
+        "vram_24gb",
+        "mace-small",
+        64,
+        128
+      ],
+      [
+        "vram_24gb",
+        "mace-small",
+        64,
+        256
+      ],
+      [
+        "vram_24gb",
+        "mace-small",
+        64,
+        384
+      ],
+      [
+        "vram_24gb",
+        "mace-small",
+        64,
+        512
+      ],
+      [
+        "vram_24gb",
+        "mace-small",
+        64,
+        768
+      ],
+      [
+        "vram_24gb",
+        "mace-small",
+        64,
+        1024
+      ],
+      [
+        "vram_48gb",
+        "mace-small",
+        64,
+        128
+      ],
+      [
+        "vram_48gb",
+        "mace-small",
+        64,
+        256
+      ],
+      [
+        "vram_48gb",
+        "mace-small",
+        64,
+        384
+      ],
+      [
+        "vram_48gb",
+        "mace-small",
+        64,
+        512
+      ],
+      [
+        "vram_48gb",
+        "mace-small",
+        64,
+        768
+      ],
+      [
+        "vram_48gb",
+        "mace-small",
+        64,
+        1024
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        128
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        256
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        384
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        512
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        768
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        1024
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        1152
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        1280
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        1408
+      ],
+      [
+        "vram_96gb",
+        "mace-small",
+        64,
+        1536
+      ]
+    ]
+  },
+  "summary": {
+    "by_model": {
+      "mace-small": {
+        "cells": 28,
+        "checkpoint": "mace-small.model",
+        "family": "mace",
+        "raw_fp16_end_to_end_wins": 15,
+        "recommended_fp16_end_to_end": 12,
+        "run_only_speedup_max": 1.675,
+        "run_only_speedup_mean": 1.458,
+        "run_only_speedup_median": 1.499
+      }
+    },
+    "by_vram": {
+      "vram_11gb": {
+        "cells": 6,
+        "gpu_gib_values": [
+          10.57
+        ],
+        "gpu_names": [
+          "NVIDIA GeForce RTX 2080 Ti"
+        ],
+        "name": "vram_11gb",
+        "raw_fp16_end_to_end_wins": 6,
+        "recommended_fp16_end_to_end": 6,
+        "run_only_speedup_max": 1.64,
+        "run_only_speedup_mean": 1.589,
+        "run_only_speedup_median": 1.587,
+        "vram_gib": 11,
+        "vram_range_gib": [
+          0.0,
+          20.0
+        ]
+      },
+      "vram_24gb": {
+        "cells": 6,
+        "gpu_gib_values": [
+          23.52,
+          31.47
+        ],
+        "gpu_names": [
+          "NVIDIA GeForce RTX 4080 SUPER",
+          "NVIDIA GeForce RTX 4090"
+        ],
+        "name": "vram_24gb",
+        "raw_fp16_end_to_end_wins": 4,
+        "recommended_fp16_end_to_end": 2,
+        "run_only_speedup_max": 1.675,
+        "run_only_speedup_mean": 1.57,
+        "run_only_speedup_median": 1.56,
+        "vram_gib": 24,
+        "vram_range_gib": [
+          20.0,
+          40.0
+        ]
+      },
+      "vram_48gb": {
+        "cells": 6,
+        "gpu_gib_values": [
+          47.37
+        ],
+        "gpu_names": [
+          "NVIDIA GeForce RTX 4090"
+        ],
+        "name": "vram_48gb",
+        "raw_fp16_end_to_end_wins": 5,
+        "recommended_fp16_end_to_end": 4,
+        "run_only_speedup_max": 1.6,
+        "run_only_speedup_mean": 1.528,
+        "run_only_speedup_median": 1.527,
+        "vram_gib": 48,
+        "vram_range_gib": [
+          40.0,
+          56.0
+        ]
+      },
+      "vram_96gb": {
+        "cells": 10,
+        "gpu_gib_values": [
+          94.97
+        ],
+        "gpu_names": [
+          "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+        ],
+        "name": "vram_96gb",
+        "raw_fp16_end_to_end_wins": 0,
+        "recommended_fp16_end_to_end": 0,
+        "run_only_speedup_max": 1.467,
+        "run_only_speedup_mean": 1.271,
+        "run_only_speedup_median": 1.22,
+        "vram_gib": 96,
+        "vram_range_gib": [
+          85.0,
+          null
+        ]
+      }
+    },
+    "overall": {
+      "cells": 28,
+      "raw_fp16_end_to_end_wins": 15,
+      "recommended_fp16_end_to_end": 12,
+      "run_only_speedup_max": 1.675,
+      "run_only_speedup_mean": 1.458,
+      "run_only_speedup_median": 1.499
+    }
+  },
+  "vram_profiles": {
+    "vram_11gb": {
+      "cells": 6,
+      "gpu_gib_values": [
+        10.57
+      ],
+      "gpu_names": [
+        "NVIDIA GeForce RTX 2080 Ti"
+      ],
+      "name": "vram_11gb",
+      "raw_fp16_end_to_end_wins": 6,
+      "recommended_fp16_end_to_end": 6,
+      "run_only_speedup_max": 1.64,
+      "run_only_speedup_mean": 1.589,
+      "run_only_speedup_median": 1.587,
+      "vram_gib": 11,
+      "vram_range_gib": [
+        0.0,
+        20.0
+      ]
+    },
+    "vram_24gb": {
+      "cells": 6,
+      "gpu_gib_values": [
+        23.52,
+        31.47
+      ],
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4080 SUPER",
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "name": "vram_24gb",
+      "raw_fp16_end_to_end_wins": 4,
+      "recommended_fp16_end_to_end": 2,
+      "run_only_speedup_max": 1.675,
+      "run_only_speedup_mean": 1.57,
+      "run_only_speedup_median": 1.56,
+      "vram_gib": 24,
+      "vram_range_gib": [
+        20.0,
+        40.0
+      ]
+    },
+    "vram_48gb": {
+      "cells": 6,
+      "gpu_gib_values": [
+        47.37
+      ],
+      "gpu_names": [
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "name": "vram_48gb",
+      "raw_fp16_end_to_end_wins": 5,
+      "recommended_fp16_end_to_end": 4,
+      "run_only_speedup_max": 1.6,
+      "run_only_speedup_mean": 1.528,
+      "run_only_speedup_median": 1.527,
+      "vram_gib": 48,
+      "vram_range_gib": [
+        40.0,
+        56.0
+      ]
+    },
+    "vram_96gb": {
+      "cells": 10,
+      "gpu_gib_values": [
+        94.97
+      ],
+      "gpu_names": [
+        "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+      ],
+      "name": "vram_96gb",
+      "raw_fp16_end_to_end_wins": 0,
+      "recommended_fp16_end_to_end": 0,
+      "run_only_speedup_max": 1.467,
+      "run_only_speedup_mean": 1.271,
+      "run_only_speedup_median": 1.22,
+      "vram_gib": 96,
+      "vram_range_gib": [
+        85.0,
+        null
+      ]
+    }
+  }
+}
